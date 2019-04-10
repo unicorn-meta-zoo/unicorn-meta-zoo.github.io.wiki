@@ -1,1 +1,1 @@
-Wiki contributions licenced under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), as is user-contributed content on the Stack Exchange network.
+Wiki contributions licenced under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
