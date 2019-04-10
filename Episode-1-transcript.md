@@ -58,6 +58,8 @@ Let me say hello to you all, and then give you guys an opportunity to tell us a 
 
 **Abby**: That's a little better. I got one on the tip of my tongue&mdash;top of my mind actually. So I run internally a weekly segment. We send out a little fireside chat to all the employees of the company that's got updates and news and there's a weekly segment on it called the "Question of the Week". And I go around the network or I take suggestions for a cool question that been asked recently that's a good example of what that site's about. You know, it's upvoted, it's not closed, it's got interesting answers and good conversation. Maybe presenting a couple of different perspectives. And I always find myself going to Worldbuilding for that segment. I have to go back in my notes and say "Oh wait. I did a Worldbuilding one last week, so I can't go there this week. Fine. I'll try, you know, some other cool site that has interesting information." And I'll try to switch off technical and nontechnical. But I always go back to Worldbuilding. Man, there are so creative and curious and there are just the questions that get asked there even are like, man, I don't know if anyone could possibly answer that. And then I eat my hat or stick my foot in my mouth 'cause I scroll down and there's 70 great answers with really good ideas and theories. So I always have a good time when I go over there.
 
+[12:12]
+
 **Juan**: Alright, so one of the top ten for Abby is Wordbuilding. Jon, what about you?
 
 **Jon**: Well, so, there is one site on the network that will always have my heart and that is the Biblical Hermeneutics site.
