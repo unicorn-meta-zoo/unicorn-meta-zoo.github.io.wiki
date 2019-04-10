@@ -77,3 +77,27 @@ I've left so many questions and answers on that site that I'm constantly getting
 **Juan**: Mine is, I mean, near and dear to my heart will always be Stack Overflow en español, that's my baby right there, I love that site. And so, for those of you who don't know, I came to Stack Overflow with the intention and for the purpose of building that site, of creating it, you know, managing it. The site has graduated, it's doing well, I think it's in the Top 5 of our network's sites. It's moving, and, you know, for good reason, right? There's so many people who speak Spanish, and yeah, it's great. So, that's a site I really really like; I will always visit it, even if I don't understand. I'm a little more like Abby than I am Jon here, in this regard. The technical stuff tends to baffle me, so I use crayons all the time. I'm asking Jon to bring his crayons, just so, you know, for my sake. But yeah, I'm using crayons all the time, that's right. I try to read as much as I can, I'm really hanging out more on the Meta site of that community anyway.
 
 But yeah, it's just really good, people are people -- [no] matter what the topic is, we're going to be able to find something in common and work together to build a stronger community.
+
+**Jon**: So, when the Spanish site graduated, did you purchase a "mission accomplished" banner to put behind your...
+
+**Abby**: (laughs)
+
+**Juan**: (sighs) No... I didn't.
+
+**Abby**: How do you say that in Spanish, though?
+
+**Juan**: What? "Mission accomplished"?
+
+**Abby**: Yeah, yeah.
+
+**Jon**: That's a good point.
+
+**Juan**: _¡Misión cumplida!_
+
+**Abby**: There you go.
+
+**Jon**: Ah...
+
+**Juan**: _Misión cumplida_. No, I didn't. What I did, I had some posters made that we distributed, and we put them up in universities and things, advertising the site like "hey, we're here!", you know, "come learn how to code, get your answers to the questions that you've got".
+
+[15:50]
