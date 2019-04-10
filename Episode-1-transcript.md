@@ -36,4 +36,15 @@ Let me say hello to you all, and then give you guys an opportunity to tell us a 
 
 **Jon**: It’s my fault, in part.
 
+[5:15]
+
 **Juan**: It’s on record, Jon. You can’t take it back.
+
+**Jon**: It is on record; if you go back to the blog post that announces it, my little UserVoice thing was quoted there, which was kind-of a surprise, I hadn't realized Jeff had paid any attention to that. And that's part of the reason that we have meta, right? It's because we want to give people the idea that we're paying attention to them. And that's been hard, right? As the site has grown, as our company has grown, it's been harder and harder to give people that sense of feedback. So this is, I think, a piece of that puzzle, this podcast.
+
+**Juan**: Yeah, that's good. Abby, do you have any goals for this podcast that you'd like to share?
+
+**Abby**: For sure. This is one link in a chain of -- initiatives is a generous term -- thing that I'd like to see do that that I call "share early, share often". We have this kind-of "default public" policy both internally and externally, which loosely stated means that if there is no good reason to keep something internal or secret or whatever -- no financials, no personal information or whatever -- we should let people see it; we should let people know what's happening. And I think something that we've gotten a little scared of over the last couple years, as a company, and also in our team, is doing that, is sharing things early and often, even when we might be wrong about something. Just sharing "let's chat about this thing, and see if it's worth talking about or not". We're a little bit afraid of people saying "oh, they're going to do it!" or "oh, that's a terrible idea and they're going to do it and I hate it!" or whatever, instead of just having a conversation about what's important, what our values are, what we think we might need to do, what direction we might want to go in, and letting more people from the community and the company be part of those conversations. So that's kind of the "share early, share often" campaign that I hold near and dear to my heart. And I see this as a really good oppertunity to just informally, not really trying to get a message out there, but just show people, what is it like when we get on a Hangout together and talk about whatever's on our mind, whatever the issue of the day is. Like the really early early Stack Overflow podcast, literally just record our Hangout meeting, as we're trying to wrestle something through, or figure out what to do next. And I really love that idea, I hope the people who listen to it -- if they listen to it -- really like that too.
+
+[7:35]
+
