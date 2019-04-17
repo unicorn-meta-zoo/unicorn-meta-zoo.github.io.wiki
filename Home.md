@@ -2,4 +2,6 @@ Welcome to the Unicorn Meta Zoo wiki!
 
 Listeners have generously contributed their time to create episode transcripts:
 
-1. [Why another podcast?](https://github.com/unicorn-meta-zoo/unicorn-meta-zoo.github.io/wiki/Episode-1-transcript)
+1. [Why another podcast?](https://github.com/unicorn-meta-zoo/unicorn-meta-zoo.github.io/wiki/Why-another-podcast%3F-%5BTranscript%5D)
+
+If you'd like to help, please see the [contributor guide](https://github.com/unicorn-meta-zoo/unicorn-meta-zoo.github.io/blob/master/CONTRIBUTING.md).
