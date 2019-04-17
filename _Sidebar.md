@@ -1,1 +1,1 @@
-Please leave a timestamp at the start and end of every chuck you transcribe so that other transcribers know where to start. Please don't edit out timestamps so that listeners have an easier time finding that bit of the episode. 
+Please leave a timestamp at the start and end of every chunk you transcribe so that other transcribers know where to start. Please don't edit out timestamps so that listeners have an easier time finding that bit of the episode. 
