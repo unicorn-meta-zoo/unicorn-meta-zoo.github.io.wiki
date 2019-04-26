@@ -1,5 +1,11 @@
 [Recording](https://dts.podtrac.com/redirect.mp3/unicorn-meta-zoo.github.io/episodes/why-podcast.mp3)
 
+Background: Five, four, three, two, one. *inaudible* All engines running. We have it this time! Liftoff! We have a liftoff!
+
+*song plays*
+
+[0:23]
+
 **Juan**: Welcome everyone to episode one of this podcast, our very first one. My name is Juan M, I am a community manager here at Stack Overflow and I am joined by two of my colleagues&mdash;welcome Abby, welcome Jon.
 
 Let me say hello to you all, and then give you guys an opportunity to tell us a little bit about who you are. So, why don't we just do that now? Abby, let me pass on to ya; how are you today?
