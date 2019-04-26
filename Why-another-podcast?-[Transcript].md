@@ -2,7 +2,7 @@
 
 Background: Five, four, three, two, one. *inaudible* All engines running. We have it this time! Liftoff! We have a liftoff!
 
-*song plays*
+*The theme song starts playing*
 
 [0:23]
 
@@ -111,3 +111,4 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 **Juan**: _Misión cumplida_. No, I didn't. What I did, I had some posters made that we distributed, and we put them up in universities and things, advertising the site like "hey, we're here!", you know, "come learn how to code, get your answers to the questions that you've got".
 
 [15:50]
+
