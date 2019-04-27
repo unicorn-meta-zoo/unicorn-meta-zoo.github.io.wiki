@@ -108,17 +108,25 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Jon**: Ah...
 
-**Juan**: _Misión cumplida_. No, I didn't. What I did, I had some posters made that we distributed, and we put them up in universities and things, advertising the site like "hey, we're here!", you know, "come learn how to code, get your answers to the questions that you've got", and-- so yeah, we did that, but now there wasn't anything. As a matter of fact, I did get -- uh -- a little "hacky-sack" *Jon laughs* from a user. Yeah, a little. I mean that's how I used to call it. Yeah! So--
+**Juan**: _Misión cumplida_. No, I didn't. What I did, I had some posters made that we distributed, and we put them up in universities and things, advertising the site like "hey, we're here!", you know, "come learn how to code, get your answers to the questions that you've got", and-- so yeah, we did that, but now there wasn't anything. As a matter of fact, I did get -- uh -- a little "hacky-sack" *Jon laughs* from a user. Yeah, a little. I mean that's how I used to call it.
 
-**Jon**: Yeah! It's a little ba--
+**Jon**: Yeah! So--
 
-**Juan**: Yeah! It has a little smiley face on it, for the colors of the sun (which is yellow). So this thing has been with me for (yeah) many years.
+**Juan**: Yeah! It's a little ba-- Yeah! It has a little smiley face on it, for the colors of the sun (which is yellow). So this thing has been with me for (yeah) many years.
 
 **Abby**: I love that. I hope the user is, uh, listening out there knows there is a meaningful little smiley face that guy gave.
 
-**Juan**: Me too. Me, too.
+**Juan**: Me too. Me too. Me too. 
 
 [16:07]
 
+**Juan**: Well, awesome. Well -- well, as we continue talking about this, your podcast, um, are we in competition with anyone? Do you guys feel we are going to riffle any feathers? With the content we will be creating?
 
+**Abby**: Our -- our podcast, you mean?
+
+**Juan**: Yeah, our podcast.
+
+**Abby**: Uh, I can imagine us rifling Jay Hammels -- Jay Hammels's feathers because he would like to -- he would like to be *Juan laughs* invited on our podcast, and as we know *inaudible*. Uh, once he gets wind of this, he might be jealous that we didn't invite him on.
+
+[16:35]
 
