@@ -1,6 +1,6 @@
 [Recording](https://dts.podtrac.com/redirect.mp3/unicorn-meta-zoo.github.io/episodes/why-podcast.mp3)
 
-Background: Five, four, three, two, one. *inaudible* All engines running. We have it this time! Liftoff! We have a liftoff!
+**Background**: Five, four, three, two, one. All engines running. We have it this time! Liftoff! We have a liftoff!
 
 *The theme song starts playing*
 
@@ -108,7 +108,9 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Jon**: Ah...
 
-**Juan**: _Misión cumplida_. No, I didn't. What I did, I had some posters made that we distributed, and we put them up in universities and things, advertising the site like "hey, we're here!", you know, "come learn how to code, get your answers to the questions that you've got".
+**Juan**: _Misión cumplida_. No, I didn't. What I did, I had some posters made that we distributed, and we put them up in universities and things, advertising the site like "hey, we're here!", you know, "come learn how to code, get your answers to the questions that you've got", and-- so yeah, we did that, but now there wasn't anything. As a matter of fact, I did get -- uh -- a little "hacky-sack" *Jon laughs* from a user. A little-- yeah
 
 [15:50]
+
+
 
