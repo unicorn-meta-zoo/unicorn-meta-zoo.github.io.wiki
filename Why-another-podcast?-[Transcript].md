@@ -126,7 +126,11 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Juan**: Yeah, our podcast.
 
-**Abby**: Uh, I can imagine us rifling Jay Hammels -- Jay Hammels's feathers because he would like to -- he would like to be *Juan laughs* invited on our podcast, and as we know *inaudible*. Uh, once he gets wind of this, he might be jealous that we didn't invite him on.
+**Abby**: Uh, I can imagine us rifling Jaydle [Jay Hanlon]'s -- Jaydles's feathers because he would like to -- he would like to be *Juan laughs* invited on our podcast, and as we know *inaudible*. Uh, once he gets wind of this, he might be jealous that we didn't invite him on. Maybe we should invite him on.
+
+**Juan**: Maybe we should. Maybe he could be a guest--
+
+**Abby**: Yeah.
 
 [16:35]
 
