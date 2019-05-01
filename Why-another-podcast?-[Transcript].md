@@ -224,7 +224,27 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 [20:30]
 
+**Abby**: specify that we want dollars and not--
 
+**Jon, Juan, Abby**: Hmm, yeah.
+
+**Jon**: It's true *laughs*
+
+**Juan**: Yeah, we'll need to talk to marketing about that.
+
+**Jon**: Yeah.
+
+**Juan**: Well, with that, let's end our first episode. Thank you so much for watching, for joining us and listening today. We do look forward to hearing from you; we're gonna have more announcements and more features coming up in the future. Hope to see you in the next episode!
+
+**Jon**: Yeah, looking forward to it. 
+
+**Abby**: Sounds great, thank y'all! Bye gang!
+
+**Juan**: Bye.
+
+*exit music starts*
+
+[END]
 
 
 
