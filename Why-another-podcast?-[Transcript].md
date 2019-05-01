@@ -178,6 +178,19 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Juan**: You got to get your mom proud. You gotta make Mom proud. So, the reason why I'm asking if we have any kind of enemies, or if you see any of that coming is that-- any of that coming down-- is because we don't want to get in the way of our advertisers, right, and the big bucks are going to be paying us to produce the show.
 
+[18:43]
+
+**Jon**: Oh, yeah, that too.
+
+**Abby**: Exactly.
+
+**Juan**: And so, we don't want to have a conflict of interest here, and we really want to keep things as tight as we can. And so, I know we have a few advertisers that are already coming in, and, uh, Jon is the one who responds to these,
+
+**Jon**: Yeah.
+
+**Juan**: Jon, do we have any of those?
+
+**Jon**: Yeah, um, we did get a big truck of money that came and backed up with that *inaudible word*. And it was from the Ask a Question Wizard, and the reason they're advertising right now is because it's a new initiative. Well, we've been working on it for a while, but it's finally going into testing, and send it to new users, about half of the new users, who ask a question will see this, and it's a guided way of asking a question instead of getting this box with nothing in it, and you have to fill an "Okay, what's my title? Okay, what are my tags?". This is a guided approach
 
 
 
