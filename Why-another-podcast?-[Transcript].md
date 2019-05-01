@@ -144,6 +144,11 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Juan**: What about you [Jon]? Can you think of any?
 
-**Jon**: Uh, I don't think *inaudible* is quaking in their boots.
+**Jon**: Uh, I don't think Cereal is quaking in their boots right now because, um, *Jon laughs*. I-- our audience is going to be much smaller, and, um, that's fine because we have a very specific group of people that, uh, we want to talk to and that's our super engaged users.
+
+**Juan**: Yeah, you know, they're often moderators or very heavily involved in moderator activities on other sites. You know, all sorts of our sites. So, those are the folks I really want to talk to, and I can give up being a famous podcaster if we're able to, uh, to talk to the people we want to talk to and hear from them. And, hopefully that's *you*, that we're talking to.
+
+**Abby**: Yeah, yeah.
+
 
 
