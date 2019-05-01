@@ -150,5 +150,6 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Abby**: Yeah, yeah.
 
+[17:41]
 
 
