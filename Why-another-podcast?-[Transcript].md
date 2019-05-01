@@ -152,4 +152,18 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 [17:41]
 
+**Abby**: I think that the peak potential audience for us in this podcast I would put it around 700 people, maybe. Y'know, thinking of moderators around the network and a few other folks. Y'know, not going for broad interest here; we are going for indepth, curious about what we talk about, what we're thinking about, what might be coming down the pike, or whatever. We want to give that insight and hear from you. Maybe, I think. What you would like us to touch on? Are you curious about--  what we have been weirdly cagey about, and maybe we can provide some insight into. Maybe we can't also, you know, no promises.
+
+**Juan**: Yeah, yeah.
+
+**Abby**: Yeah, that's what we're really going for, that's what I'd like.  
+
+**Juan**: Yeah, that's also--
+
+**Jon**: *inaudible*--
+
+**Juan**: the reason-- go ahead Jon.
+
+**Jon**: Also, I hope my mom will listen.
+
 
