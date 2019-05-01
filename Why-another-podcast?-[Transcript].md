@@ -134,3 +134,16 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 [16:35]
 
+**Abby**: There we go. We could have him as a guest, Joel, David-- the whole Stack Overflow podcast gang. We could say, hey, look, come hang out over here. It's a lot easier, takes a lot less time. 
+
+**Juan**: It really is. *Abby laughs* It really is.
+
+**Abby**: That's what I'm most excited about.
+
+**Jon**: So--
+
+**Juan**: What about you [Jon]? Can you think of any?
+
+**Jon**: Uh, I don't think *inaudible* is quaking in their boots.
+
+
