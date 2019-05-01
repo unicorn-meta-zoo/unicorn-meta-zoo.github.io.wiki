@@ -166,4 +166,20 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Jon**: Also, I hope my mom will listen.
 
+**Juan**: Yeah, yeah!
+
+*Jon and Juan laugh*
+
+**Jon**: 801, 801!
+
+**Juan**: Right. Yeah, yeah. *Jon chuckles*
+
+**Abby**: 801.
+
+**Juan**: You got to get your mom proud. You gotta make Mom proud. So, the reason why I'm asking if we have any kind of enemies, or if you see any of that coming is that-- any of that coming down-- is because we don't want to get in the way of our advertisers, right, and the big bucks are going to be paying us to produce the show.
+
+
+
+
+
 
