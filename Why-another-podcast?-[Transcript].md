@@ -190,9 +190,43 @@ But yeah, it's just really good, people are people -- [no] matter what the topic
 
 **Juan**: Jon, do we have any of those?
 
-**Jon**: Yeah, um, we did get a big truck of money that came and backed up with that *inaudible word*. And it was from the Ask a Question Wizard, and the reason they're advertising right now is because it's a new initiative. Well, we've been working on it for a while, but it's finally going into testing, and send it to new users, about half of the new users, who ask a question will see this, and it's a guided way of asking a question instead of getting this box with nothing in it, and you have to fill an "Okay, what's my title? Okay, what are my tags?". This is a guided approach, and it goes through a step-by-step process you think replicates the way questions are asked on the site. And hopefully, we'll have questions. Anyway, Ask a Question Wizard, we spent a lot of money to get it going, little *inaudible*. Might as well say it, *Juan or Abby laughs* that's it. truck load of money, that's good. We need pictures, or it didn't happen. 
+**Jon**: Yeah, um, we did get a big truck of money that came and backed up with that *inaudible word*. And it was from the Ask a Question Wizard, and the reason they're advertising right now is because it's a new initiative. Well, we've been working on it for a while, but it's finally going into testing, and send it to new users, about half of the new users, who ask a question will see this, and it's a guided way of asking a question instead of getting this box with nothing in it, and you have to fill an "Okay, what's my title? Okay, what are my tags?". This is a guided approach, and it goes through a step-by-step process you think replicates the way questions are asked on the site. And hopefully, we'll have questions. Anyway, Ask a Question Wizard, we spent a lot of money to get it going, little *inaudible*. Might as well say it, *Juan or Abby laughs* that's it. Truck full of money, that's good.
 
-**Juan**: Yeah, I think we got a tonka truck, and it was handy, but it was a truck-load of money.
+**Juan**: We need pictures, or it didn't happen. 
+
+**Jon**: Yeah, I think we got a tonka truck, and it *Juan laughs* was handy, but it was a truck full of money, so--
+
+**Abby**: It was technically a truck full of money.
+
+**Juan**: It was a tonka truck with the--
+
+**Jon**: With the--
+
+**Juan**: Chocolate. With the chocolate coins coming down to the--
+
+**Abby**: To the right! Yeah!
+
+**Jon**: Yeah, those are the best.
+
+**Juan**: Those are expensive though *Jon laughs*! Have you ever got one? They are actually very expensive! And awful! They taste terrible!
+
+*Jon and Juan start laughing*
+
+*Jon and Juan start talking at the same time, making the audio inaudible*
+
+**Juan**: We need to rework the contract a little bit, yeah *Jon starts laughing*.
+
+**Jon**: Instead of just vaguely saying "truck-loads of money", we may actually need a dollar next time.
+
+**Abby**: We may only--
+
+**Juan**: Hmm...
+
+[20:30]
+
+
+
+
 
 
 
