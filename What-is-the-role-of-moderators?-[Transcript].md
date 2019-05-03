@@ -2,7 +2,7 @@
 
 [0:55]
 
-**Juan**: Hey, hey! So, my name is Juan M, I'm one of the communityt managers here. I'm not Jon, but I'm Juan, in case anybody is wondering. And yeah, happy to be here in our second episode. Jon, how are you?
+**Juan**: Hey, hey! So, my name is Juan M, I'm one of the community managers here. I'm not Jon, but I'm Juan, in case anybody is wondering. And yeah, happy to be here in our second episode. Jon, how are you?
 
 **Jon**: Personally, I am Jon and *not* Juan. You know how, like, in Spnaish class, you were all supposed to-- I don't know if you had to do this, Juan, but I had to come up with my "Spanish name", and it was always Juan, and I was like "I don't wanna be Juan, I just wanna be Jon"
 
