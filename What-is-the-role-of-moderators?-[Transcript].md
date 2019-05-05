@@ -38,3 +38,7 @@
 **Abby**: I love that.
 
 [1:42]
+
+**Abby**: I'm Abby, as I said. I'm neither Jon nor Juan. When I was in French class in middle school, I had to pick a French name and I went with Emily, because my sister's name is Emily and there's a French version of that. There's no French version of Abby or Abigail, as far as I know, although my nickname my mom used to call me as a kid -- *abeille*, which is the French word for bee, like a bumblebee, because I used to talk a lot and be really annoying and also, it sounded like my name. So, I was a bumblebee and she could tell me to buzz off, maybe that was... So, you can call me Abby or *abeille* or Emily or "hey you" or "buzz off" or whatever you feel like. Speaking of bumblebees and buzzing off, we're gonna talk about moderation today. Is that a segment? So, as everyone to this listening probably knows, definitely knows -- you probably are a moderator, if you're listening to this, honestly, our audience is fairly limited. Um, we rely on our moderators throughout the network to keep things mooving, keep things running, keep things clean and civil but also just keep the communities kind of tightly knitted and working together really well, so we wanted to take a little bit of time today to talk about moderators. Moderation. What do they do, what should they do, what do they need from us, what do we do for them, et cetera. So, I guess the first thing we got to do is define our terms, right? That's where you start...
+
+[2:57]
