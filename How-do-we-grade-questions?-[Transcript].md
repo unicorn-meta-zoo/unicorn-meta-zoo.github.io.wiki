@@ -1,8 +1,5 @@
 [Recording](https://dts.podtrac.com/redirect.mp3/unicorn-meta-zoo.github.io/episodes/question-grade.mp3)
 
-Recording
-Recording
-
 Background: Five, four, three, two, one, zero. _music starts playing_ All engines running! Liftoff -- we have a liftoff!
 
 _music continues playing_
@@ -47,7 +44,7 @@ Juan: Yeah, definitely some bad ones. I think the bad ones are ones where people
 
 [2:17]  
 
-**Abby**: [_laughs] _Juan the former teacher over here seems to be speaking from experience.
+**Abby**: [_laughs_] Juan the former teacher over here seems to be speaking from experience.
 
 **Juan**: Oh, yeah, man. Yeah. All the time. Never failed.
 
