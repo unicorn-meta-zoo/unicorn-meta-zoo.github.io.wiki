@@ -75,3 +75,13 @@ Juan: Yeah, definitely some bad ones. I think the bad ones are ones where people
 **Jon**: So, we're obviously talking about Stack Overflow and Stack Exchange.
 
 [04:17]
+
+**Jon**: And, that's sort of the lifeblood of our sites, are questions. You gotta have someone to ask the question; otherwise, there's no space for the answers to go. And, so, uh-- Abby, I'm going to pick on you because I know that you haven't thought as much but--
+
+**Abby**: Yeah--
+
+**Jon**: --what would you think would be a good way to measure the quality of a question? 
+
+**Abby**: That's really *really* hard as we know because we've tried to figure it out for a long time: those upvotes and downvotes on questions the same way we do on answers, and I think the hover text on the upvote/downvote button is this question is... "research effort" or the downvote button says "no research effort".
+
+[04:59]
