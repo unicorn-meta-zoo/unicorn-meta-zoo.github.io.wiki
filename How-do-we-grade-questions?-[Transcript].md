@@ -6,41 +6,41 @@ _music continues playing_
 
 [0:24]
 
-Jon: Well, hello! My name is Jon Ericson, and this is our... I think it is our third episode, and I'm here with Abby.
+**Jon**: Well, hello! My name is Jon Ericson, and this is our... I think it is our third episode, and I'm here with Abby.
 
-Abby: Hello!
+**Abby**: Hello!
 
-Jon: Aaaand, with Juan!
+**Jon**: Aaaand, with Juan!
 
-Juan: Howdy folks!
+**Juan**: Howdy folks!
 
-Jon: And we're just three community managers sitting in a room, talking about Stack Exchange and Stack Overflow. We are going to be talking about questions, and I had a question for both Abby and Juan. Have you heard of the expression: "There's no such thing as a bad question"?
+**Jon**: And we're just three community managers sitting in a room, talking about Stack Exchange and Stack Overflow. We are going to be talking about questions, and I had a question for both Abby and Juan. Have you heard of the expression: "There's no such thing as a bad question"?
 
-Juan: Yes, all the time.
+**Juan**: Yes, all the time.
 
-Abby: Yes, and I think so.
+**Abby**: Yes, and I think so.
 
-Jon: And what was the context when you heard that?
+**Jon**: And what was the context when you heard that?
 
 _Juan laughs_
 
-Abby: I think it was on a bumper sticker.
+**Abby**: I think it was on a bumper sticker.
 
 _Jon and Abby laugh_
 
-Abby: Definitely outside the context. I mean, I've heard in the context of Stack Overflow and Stack Exchange as well, but it's one of those things that people tell ya; you know, you raise your hand in class, and "Hey! I have what's probably a stupid question", and someone says "There's no such thing as a stupid question, only stupid answers." or "bad answers" or whatever. That's definitely where I've heard it before. _Jon or Juan laughs_ That's definitely what I've heard before.
+**Abby**: Definitely outside the context. I mean, I've heard in the context of Stack Overflow and Stack Exchange as well, but it's one of those things that people tell ya; you know, you raise your hand in class, and "Hey! I have what's probably a stupid question", and someone says "There's no such thing as a stupid question, only stupid answers." or "bad answers" or whatever. That's definitely where I've heard it before. _Jon or Juan laughs_ That's definitely what I've heard before.
 
-Jon: Yeah; Juan, what about you?
+**Jon**: Yeah; Juan, what about you?
 
-Juan: Yeah, similar. I think mine has come from an H.R. presentation.
+**Juan**: Yeah, similar. I think mine has come from an H.R. presentation.
 
-Jon: Ah, yes.
+**Jon**: Ah, yes.
 
-Juan: Where people are describing the benefits that you get if you sign this. This happens and ends in... It's okay if you ask questions because there is no such thing as a bad question.
+**Juan**: Where people are describing the benefits that you get if you sign this. This happens and ends in... It's okay if you ask questions because there is no such thing as a bad question.
 
-Jon: Now, I have another question. Is that true? Like, in the H.R. presentation or in the classroom presentation? Can you think of some questions that were bad?
+**Jon**: Now, I have another question. Is that true? Like, in the H.R. presentation or in the classroom presentation? Can you think of some questions that were bad?
 
-Juan: Yeah, definitely some bad ones. I think the bad ones are ones where people, obviously, weren't paying attention, and the presenter or the teacher just said that very same thing, like "write your name at the top of the test before you start", and someone says "where do we write our name?", well, that's not a good question. You obviously were not paying attention.
+**Juan**: Yeah, definitely some bad ones. I think the bad ones are ones where people, obviously, weren't paying attention, and the presenter or the teacher just said that very same thing, like "write your name at the top of the test before you start", and someone says "where do we write our name?", well, that's not a good question. You obviously were not paying attention.
 
 [2:17]  
 
