@@ -82,6 +82,30 @@ _Jon and Abby laugh_
 
 **Jon**: --what would you think would be a good way to measure the quality of a question? 
 
-**Abby**: That's really *really* hard as we know because we've tried to figure it out for a long time: those upvotes and downvotes on questions the same way we do on answers, and I think the hover text on the upvote/downvote button is this question is... "research effort" or the downvote button says "no research effort".
+[4:34] **Abby**: That's really really hard as we know because we've tried to figure it out for a long time: those upvotes and downvotes on questions the same way we do on answers, and I think the little hover text on the upvote/downvote button is this question is... "helpful and shows research effort" or the downvote says "this shows no research effort" and, um, the upvote... I don't know if those vary, or if that's just the Stack Overflow hovertext that I can remember.  But to me that seems a very, uh, somewhat simplistic way of looking at the value of a question. Because as we talked about before that the value of a question is in the quality of the answers that it generates, that it spurs people to write, you know, there are really good anecdotes or nuggets of information that now exist on the internet because someone was inspired to write them based on this question. That to me makes the question valuable, and that makes it a better question, even though if, you know, if you look at it in the vaccum of the post by it's self that's not particularly interesting. So the answer to your question, I guess, the short answer to your question.. which I think is a good question by the way..
 
-[04:59]
+[5:43] **All laugh**
+
+[5:45] **Abby continues**: Because I have no idea! Or rather I can make it as complicated as possible by thinking through it a little bit, because it's much more intricate, in my opinion, than just kind of "Oh this is useful" or "It seems like they tried alot", or something like that.
+
+[5:59] **Juan**: Yeah I would chime in with, I think the measure of how good a question is, I think, also has to do with how well it has those listening or waiting for an answer. So if someone asks a question and the answer is not useful, then maybe the question wasn't a good question, because of the answer it generated. Again so it wasn't useful to those listening. Which is subjective, which is what makes it hard, right? [Jon: Yeah] "What's the best color in the world?" or "On a scale of one to ten, what's the best color of the alphabet?".
+
+[6:39] **All laugh**
+
+[6:42] **Juan**: I'll answer that!
+
+[6:44] **Jon**: Yeah.. or even a question that's like, um, "I'm having this really difficult time with this code" and the answer is "You forgot a semicolon" and that's the problem. So the question might sound like it would be super helpful for future readers because it like "Oh I also have a problem with this thing" and then you get the answer and it's like "Well I didn't forget the semicolon, so that answer doesn't help me at all!". Heh.. [Abby: Yeah] so it's a waste of time.
+
+[7:18] **Abby**: And that's where you might look at that question and think "Oh what a great question" and "They're really trying, it's well written" uh, they're showing their code, they're showing their work, it really looks like it's gonna be useful, but then the answer is "You forgot this semicolon" so that's another one where you kind of have to judge the question based the answer, which is hard to do until there's an answer. You know, you can't really do that in a vacuum and so you don't know maybe it's amazing, or it looks amazing, it's really just "Hey you changed the name of a variable and forgot to do it in this other place" or whatever, not actually that interesting an answer. So you never really know, I guess. [whisper] Can you really measure, the value of a question?
+
+[7:50] **All Laugh**
+
+[7:53] **Juan**: I don't know Abby.. How do we even know any of this is real?
+
+[7:56] **Abby**: Exactly! Juan is on my level.
+
+[8:01] **Juan**: Continue Jon, don't let us divert you.
+
+[8:05] **Jon**: Well, that reminds me, on campus you can always tell when someone's taking a philosophy class, because they started talking about, you know, evil demons, and whether or not we were looking at a brain in a jar. [Abby laughs] Nobody really thinks about that until you take your first philosophy class and then it's like [Juan: very true] "I'm looking at a brain in a jar".
+
+[8:28]
