@@ -97,7 +97,6 @@ _Jon and Abby laugh_
 [6:44] **Jon**: Yeah.. or even a question that's like, um, "I'm having this really difficult time with this code" and the answer is "You forgot a semicolon" and that's the problem. So the question might sound like it would be super helpful for future readers because it like "Oh I also have a problem with this thing" and then you get the answer and it's like "Well I didn't forget the semicolon, so that answer doesn't help me at all!". Heh.. [Abby: Yeah] so it's a waste of time.
 
 [7:18] **Abby**: And that's where you might look at that question and think "Oh what a great question" and "They're really trying, it's well written" uh, they're showing their code, they're showing their work, it really looks like it's gonna be useful, but then the answer is "You forgot this semicolon" so that's another one where you kind of have to judge the question based the answer, which is hard to do until there's an answer. You know, you can't really do that in a vacuum and so you don't know maybe it's amazing, or it looks amazing, it's really just "Hey you changed the name of a variable and forgot to do it in this other place" or whatever, not actually that interesting an answer. So you never really know, I guess. [whisper] Can you really measure, the value of a question?
-
 [7:50] **All Laugh**
 
 [7:53] **Juan**: I don't know Abby.. How do we even know any of this is real?
@@ -108,4 +107,16 @@ _Jon and Abby laugh_
 
 [8:05] **Jon**: Well, that reminds me, on campus you can always tell when someone's taking a philosophy class, because they started talking about, you know, evil demons, and whether or not we were looking at a brain in a jar. [Abby laughs] Nobody really thinks about that until you take your first philosophy class and then it's like [Juan: very true] "I'm looking at a brain in a jar".
 
-[8:28]
+**Abby**: See, it's funny that you mention that because one of my side projects, Jon, and I've been kind of reading about philosophy [Jon: uh-huh!], and things along those lines sort of are casual (hobby) reading. That probably is where that comes from a lot, actually. Not in a class, but it may as well be.
+
+**Jon**: *laughs* All right. I think both of you touched on something that I thought of, when I started using Stack Overflow, which is that: Really, when you get right down to it, the quality of the question depends on the quality of the answers. I have definitely found that you will go to a question, and someone will have just pasted their homework. They didn't do any research, and it doesn't look like it would be useful to anyone else in the world. Then, you get some really thoughtful, smart answer who says, "Maybe this is goo-- maybe not necessarily the best, or I can talk about this other thing that touches the question." You get this long, detailed, [and] wonderful answer; the question gets upvotes because the answer was so helpful that it's obviously (like) "the question was helpful too" [Abby: m-hm], and then people edit it to make it a better question; all that sort of thing.
+
+**Juan**: I'm sure you are all in suspense about how *I* think. [Abby chuckles]. I noticed none of you asked me, so yeah [Jon and Abby laugh].
+
+**Abby**: Hey, Juan, I've got a question for you. How do you think we can measure the quality of a question, just out of curiosity?
+
+**Juan**: That is a *great* question. I'm going to make sure I answer your question, Abby. I didn't do this research but we have a wonderful data team who will answer your questions like this, and go and do some research. We want to come up with a very simple question grade, and the formula we ended up with was that we decided to rate questions as good, bad, [and] neutral. We *are* definitely saying that there are bad questions. This isn't going to be perfect because a lot of reasons. When we looked at good questions, we decided that question had a score > 0 or it had at least one answer and a score of zero, and it wasn't closed. 
+
+[11:12]
+
+
