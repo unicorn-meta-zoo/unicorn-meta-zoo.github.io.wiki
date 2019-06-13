@@ -31,7 +31,7 @@ sponsor: Top bar
 ---
 ```
 
-One tricky bit is the `url`. Not that it _should be_ [a link to the meta announcement](https://meta.stackexchange.com/questions/328475/unicorn-meta-zoo-3-how-do-we-grade-questions). The process I'm describing in this document will allow us to put the real URL in the MP3 file.
+One tricky bit is the `url`. Note that it _should be_ [a link to the meta announcement](https://meta.stackexchange.com/questions/328475/unicorn-meta-zoo-3-how-do-we-grade-questions). The process I'm describing in this document will allow us to put the real URL in the MP3 file.
 
 After that, I've written up some show notes in regular Markdown. These will be put in the MP3's description, the RSS feed item description and posted to Meta Stack Exchange. Make sure you update the actual episode URL:
 
