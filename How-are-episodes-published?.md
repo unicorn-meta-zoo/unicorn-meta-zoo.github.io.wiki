@@ -54,7 +54,7 @@ $ bundle exec ./add_tags.ksh episodes/question-grade.md
 This command requires a few things to be installed first:
 
 * [yq](https://github.com/mikefarah/yq),
-* [unicornify](https://bitbucket.org/balpha/go-unicornify/src/default/),
+* [unicornify](https://bitbucket.org/balpha/go-unicornify/src/default/) (requires go),
 * [ImageMagick](https://www.imagemagick.org/),
 * [Pandoc](https://pandoc.org/installing.html),
 * [eyeD3](https://eyed3.readthedocs.io/en/latest/installation.html) (which requires Python),
