@@ -58,7 +58,7 @@ This command requires a few things to be installed first:
 * [ImageMagick](https://www.imagemagick.org/),
 * [Pandoc](https://pandoc.org/installing.html),
 * [eyeD3](https://eyed3.readthedocs.io/en/latest/installation.html) (which requires Python),
-* a recent Ruby (I recommend [rbenv](https://github.com/rbenv/rbenv)) and then
+* a recent Ruby (I recommend using [rbenv](https://github.com/rbenv/rbenv) to manage versions) and then
 * run `gem install bundler` and `bundle install`.
 
 (Sorry!)
