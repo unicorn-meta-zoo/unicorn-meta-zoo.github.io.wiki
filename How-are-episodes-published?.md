@@ -16,7 +16,7 @@ $ git pull
 
 ## Write a metadata file
 
-Each episode needs an `.md` file to go with the `.mp3` audio. (md technically stands for MarkDown, but in this context it could easily be MetaDate.) The contents of the file will be added to the MP3 file in the form of MP3 tags. As an example, consider the [third episode](https://github.com/unicorn-meta-zoo/unicorn-meta-zoo.github.io/blob/master/episodes/question-grade.md). It starts with a YAML block:
+Each episode needs an `.md` file to go with the `.mp3` audio. (md technically stands for MarkDown, but in this context it could easily be MetaData.) The contents of the file will be added to the MP3 file in the form of MP3 tags. As an example, consider the [third episode](https://github.com/unicorn-meta-zoo/unicorn-meta-zoo.github.io/blob/master/episodes/question-grade.md). It starts with a YAML block:
 
 ```yaml
 ---
