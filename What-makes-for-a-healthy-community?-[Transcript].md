@@ -17,3 +17,15 @@
 **Juan**: I mean-- yes *Jon and Abby laugh*
 
 [0:50]
+
+**Juan**: Okay; all right. 50% alright. 
+
+**Abby**: We're gonna have a beauty contest for next year. 
+
+**Juan**: Either way we'll take the--
+
+**Jon**: Yeah. Right.
+
+**Juan**: You guys can't see it, but Jon is brushing his hair.
+
+[1:01]
