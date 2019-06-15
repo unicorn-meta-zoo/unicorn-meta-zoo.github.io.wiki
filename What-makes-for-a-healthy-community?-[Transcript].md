@@ -5,3 +5,7 @@
 *theme song plays*
 
 [0:19]
+
+**Juan:** Welcome, everyone, to another episode of the [Unicorn] Meta Zoo. Just in case you thought you had enough, well here goes more. This is like the second helpings that you never asked before, but here we are anyways bringing it to you. With me, today, are two of the smartest people I work with, not to mention better looking; we got Jon Ericson, and we got hairboat (Abby). How are you both doing today?
+
+[0:38]
