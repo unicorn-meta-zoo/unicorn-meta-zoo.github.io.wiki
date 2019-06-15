@@ -6,12 +6,14 @@
 
 [0:19]
 
-**Juan:** Welcome, everyone, to another episode of the [Unicorn] Meta Zoo. Just in case you thought you had enough, well here goes more. This is like the second helpings that you never asked before, but here we are anyways bringing it to you. With me, today, are two of the smartest people I work with, not to mention better looking; we got Jon Ericson, and we got hairboat (Abby). How are you both doing today?
+**Juan**: Welcome, everyone, to another episode of the [Unicorn] Meta Zoo. Just in case you thought you had enough, well here goes more. This is like the second helpings that you never asked before, but here we are anyways bringing it to you. With me, today, are two of the smartest people I work with, not to mention better looking; we got Jon Ericson, and we got hairboat (Abby). How are you both doing today?
 
 [0:38]
 
 **Abby**: We're here. I'm here. We're ready.
 
-**Jon**: I'm having a hard time believing that I'm better-looking than you. Y'know, smarter... I guess. *Juan laughs*
+**Jon**: I'm having a hard time believing that I'm better-looking than you. Y'know, smarter... I guess. *Juan laughs*. I will take that.
 
-[0:49]
+**Juan**: I mean-- yes *Jon and Abby laugh*
+
+[0:50]
