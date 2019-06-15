@@ -29,3 +29,17 @@
 **Juan**: You guys can't see it, but Jon is brushing his hair.
 
 [1:01]
+
+**Juan**: He applies some [inaudible]
+
+**Jon**: Ha! I'm still wearing my tuxedo, which still fits. 
+
+**Abby**: With the Mr. California sash across us.
+
+**Juan**: Still-- but still-- were you Mr. August; is that going to be [inaudible as Jon laughs]? 
+
+**Jon**: That's right!
+
+**Juan**: I love it.
+
+[1:24]
