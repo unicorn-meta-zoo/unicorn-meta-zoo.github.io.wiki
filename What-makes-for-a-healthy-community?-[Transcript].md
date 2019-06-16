@@ -34,7 +34,7 @@
 
 **Jon**: Ha! I'm still wearing my tuxedo, which still fits. 
 
-**Abby**: With the Mr. California sash across us.
+**Abby**: With the Mr. California sash across from--.
 
 **Juan**: Still-- but still-- were you Mr. August; is that going to be [inaudible as Jon laughs]? 
 
@@ -43,3 +43,13 @@
 **Juan**: I love it.
 
 [1:24]
+
+**Jon**: Yeah.
+
+**Juan**: All right. Let's get started, you two. We've got a wonderful topic today which is worth mentioning because as a Community Manager, this is one of the things we are constantly looking at, and no, it's not about the paycheck. No, it's not about the internet connection. Actually, what today's topic is is healthy communities. Right, healthy communities. So we want discuss what the thoughts are behind, and how we look at this topic, what we look for, [etcetera]. And so we're going to be asking all sorts of questions; hopefully, [we will be] trying to get at some negative truths. Let me start off with you, Jon. As we think what a healthy community is, can you define, in a sentence or two, how would you define a healthy community? Let's just start there. How would you define a healthy community?
+
+**Jon**: I think a healthy community is one that is fulfilling for purpose; it has a purpose for existance, and doing it in an enjoyable way that is comfortable for the people who are in it. I think that there are an awful lot of groups where there is a purpose, but nobody is focused on it, and the purpose of it is hanging out, having fun, and enjoying other people's company, and that's cool. I think a healthy community is living up to the purpose it has, even if that's just enjoying other people's company.
+
+**Juan**: That's really good. Abby, can you add a little side note to that?
+
+[2:55]
